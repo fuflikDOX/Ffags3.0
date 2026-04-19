@@ -1,0 +1,95 @@
+{
+  "DFIntTaskSchedulerTargetFps": "0",
+  "FFlagTaskSchedulerLimitTargetFpsTo2402": "False",
+  "DFIntTaskSchedulerMaxThreadCount": "4",
+  "FFlagTaskSchedulerAvoidSleep": "True",
+  "FFlagTaskSchedulerForceHighPriority": "True",
+
+  "DFIntMaxFrameBufferSize": "2",
+  "DFIntDefaultFrameTimeMs": "0",
+  "FFlagCyclicExecutiveFastExecution": "True",
+  "DFIntCyclicExecutiveThrottledSleepMicroSeconds": "0",
+
+  "FFlagDisablePostFx": "True",
+  "FIntRenderShadowIntensity": "0",
+  "FIntRenderShadowmapBias": "1",
+  "FIntDebugForceMSAASamples": "0",
+  "DFIntDebugFRMQualityLevelOverride": "1",
+  "DFIntRomarkStartWithGraphicQualityLevel": "1",
+  "FFlagFixGraphicsQuality": "True",
+  "FFlagCommitToGraphicsQualityFix": "True",
+
+  "DFIntRenderClampRoughnessMax": "-640000000",
+  "FFlagDebugSkyGray": "True",
+
+  "FFlagRenderNoLod": "True",
+  "DFIntCSGLevelOfDetailSwitchingDistance": "0",
+  "DFIntCSGLevelOfDetailSwitchingDistanceFalloff": "0",
+
+  "FFlagDisableOcclusionQueries": "True",
+  "FFlagRenderUnnecessaryLights": "False",
+  "FFlagRenderLightGrid": "False",
+
+  "FIntFRMMaxGrassDistance": "0",
+  "FIntFRMMinGrassDistance": "0",
+  "FIntRenderGrassDetailStrands": "0",
+  "FIntRenderGrassHeightFieldSize": "0",
+  "DFIntRenderGrassMaxBlades": "0",
+  "FFlagRenderGrassEnabled": "False",
+
+  "DFFlagTextureQualityOverrideEnabled": "True",
+  "DFIntTextureQualityOverride": "0",
+  "FIntTextureCompositorLowResFactor": "1",
+  "DFIntTextureCompositorActiveJobs": "1",
+  "FIntDebugTextureManagerSkipMips": "-1",
+
+  "FFlagLowEndDeviceModeEnabled": "True",
+  "DFIntLowEndDeviceMemoryThresholdMB": "8192",
+
+  "FFlagDebugGraphicsPreferVulkan": "False",
+  "FFlagDebugGraphicsDisableDirect3D11": "False",
+
+  "FFlagEnableBetterSchedulerOnCyclicExecutive": "True",
+  "DFFlagFastEndUpdateLoop": "True",
+  "FFlagFasterPreciseTime4": "True",
+  "FFlagUISUseLastFrameTimeInUpdateInputSignal": "True",
+
+  "FFlagOptimizeNetwork": "True",
+  "FFlagOptimizeNetworkRouting": "True",
+  "FFlagOptimizeNetworkTransport": "True",
+  "FFlagOptimizeServerTickRate": "True",
+
+  "DFIntConnectionMTUSize": "1200",
+  "DFIntRakNetMtuValue2InBytes": "1200",
+
+  "DFIntPlayerNetworkUpdateRate": "60",
+  "DFIntMaximumFrequencyOfSendingTransferPackets": "60",
+  "DFIntS2PhysicsSenderRate": "60",
+
+  "DFIntRakNetResendTimeoutMS": "30",
+  "DFIntRakNetNakResendDelayMsMax": "15",
+  "DFIntRakNetNakResendDelayRttPercent": "5",
+
+  "DFIntMaxDataPacketPerSend": "4096",
+  "DFIntMaxInflightPackets": "256",
+  "DFIntMinimumInflightPackets": "1",
+
+  "DFIntNetworkPrediction": "1",
+  "DFIntNetworkLatencyTolerance": "1",
+
+  "FFlagNetworkFastPath": "True",
+  "FFlagNetworkSkipUnreliableThrottle": "True",
+
+  "FIntPhysicsLowVelocityEpsilon": "1",
+  "FIntPhysicsHighVelocityEpsilon": "1",
+
+  "FFlagDebugDisableTelemetryEphemeralCounter": "True",
+  "FFlagDebugDisableTelemetryEphemeralStat": "True",
+  "FFlagDebugDisableTelemetryEventIngest": "True",
+  "FFlagDebugDisableTelemetryPoint": "True",
+  "FFlagDebugDisableTelemetryV2Counter": "True",
+  "FFlagDebugDisableTelemetryV2Event": "True",
+  "FFlagDebugDisableTelemetryV2Stat": "True",
+  "FFlagRobloxCriticalAnalyticsEnabled": "False",
+  "FFlagAdServiceEnabled": "False"
+}
